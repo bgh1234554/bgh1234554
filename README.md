@@ -34,6 +34,7 @@ Java/Spring 기반 백엔드 개발자를 목표로 하는 한양대학교 ERICA
 - Brevo SDK 기반 이메일 인증 구현
 
 🔗 [team-dartoo Organization](https://github.com/team-dartoo)
+🔗 [Velog에 시리즈로 제가 한 역할에 대한 설명이 있습니다.](https://velog.io/@bgh1234554/series/%EC%BA%A1%EC%8A%A4%ED%86%A4%EB%94%94%EC%9E%90%EC%9D%B8)
 
 ---
 
